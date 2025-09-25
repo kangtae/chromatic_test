@@ -1,7 +1,7 @@
 .storybook-button {
   display: inline-block;
   cursor: pointer;
-  border: 5px solid red;
+  border: 3px solid blue;
   border-radius: 10em;
   font-weight: 700;
   line-height: 1;
